@@ -1,0 +1,40 @@
+{
+  "draws": 128,
+  "r0_m": 0.05,
+  "structure_function": [
+    {
+      "lag_m": 0.0017857142857142859,
+      "kolmogorov_rad2": 0.026647617508296622,
+      "observed_rad2": 0.023391204619763253,
+      "standard_error_rad2": 0.0003492607314888527
+    },
+    {
+      "lag_m": 0.0035714285714285718,
+      "kolmogorov_rad2": 0.08460091213023255,
+      "observed_rad2": 0.07203220453288578,
+      "standard_error_rad2": 0.001413053476454847
+    },
+    {
+      "lag_m": 0.0071428571428571435,
+      "kolmogorov_rad2": 0.2685911538260007,
+      "observed_rad2": 0.21859357616194797,
+      "standard_error_rad2": 0.005750896163273626
+    },
+    {
+      "lag_m": 0.014285714285714287,
+      "kolmogorov_rad2": 0.852723760265492,
+      "observed_rad2": 0.6526641436369013,
+      "standard_error_rad2": 0.023322677892569296
+    },
+    {
+      "lag_m": 0.02142857142857143,
+      "kolmogorov_rad2": 1.6760763422649287,
+      "observed_rad2": 1.2261185506397618,
+      "standard_error_rad2": 0.052869353005941956
+    }
+  ],
+  "max_relative_power_error_source": 1.3537652998607541e-08,
+  "max_relative_power_error_distributed": 1.1569615943063383e-07,
+  "no_turbulence_source_vs_distributed_rms": 1.1662230542784392e-07,
+  "no_turbulence_inverse_fidelity": 0.9999999519026599
+}

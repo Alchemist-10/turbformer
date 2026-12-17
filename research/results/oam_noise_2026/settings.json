@@ -1,0 +1,23 @@
+{
+  "output": "research\\results\\oam_noise_2026",
+  "legacy": "test_ood.h5",
+  "checkpoint": "best_model_epoch34.pth",
+  "suite": "noise",
+  "legacy_per_mode": 2,
+  "repeats": 2,
+  "seed": 260220,
+  "batch_size": 16,
+  "threads": 2,
+  "skip_swin": true,
+  "torch": "2.12.1+cpu",
+  "numpy": "2.4.6",
+  "device": "cpu",
+  "checkpoint_sha256": null,
+  "aperture_radius_m": 0.033,
+  "distance_m": 50.0,
+  "grid_size": 224,
+  "sweep_r0_m": [
+    0.2,
+    0.05
+  ]
+}
