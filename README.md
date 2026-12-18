@@ -28,6 +28,14 @@ The main study covers 48 beam modes and 864 simulated observations. It varies tu
 
 The results apply to the simulated complex-field receiver and the known set of single beam modes used in the benchmark. The [manuscript](research/manuscript.md) documents the phase-screen validation and the limits of the simulation.
 
+## Original restoration preview
+
+The original evaluation reported 99.48% mean ring purity. Inference took 26.25 ms per sample on an NVIDIA T4.
+
+![Restored image](screenshots/restoredImagetested.png)
+
+![Test result](screenshots/testresult.jpg)
+
 ## Future goals
 
 - **Validate the findings beyond the current simulator.** Repeat the benchmark with an independently implemented propagation model and measured complex fields from an optical bench. Check whether the metric rankings and the pupil-aware decoder's advantage carry over.
@@ -56,14 +64,3 @@ Use a unique output directory for each run. The summary includes per-case predic
 | [`data/generate_hdf5.py`](data/generate_hdf5.py) | Original Laguerre–Gaussian dataset generator |
 | [`train.py`](train.py) | Training and checkpoint entry point |
 | [`research/`](research/) | Optical benchmark, statistical analysis, manuscript, and recorded results |
-
-<details>
-<summary>Original restoration preview</summary>
-
-The original evaluation reported 99.48% mean ring purity. Inference took 26.25 ms per sample on an NVIDIA T4.
-
-![Restored image](screenshots/restoredImagetested.png)
-
-![Test result](screenshots/testresult.jpg)
-
-</details>
