@@ -60,7 +60,7 @@ Use a unique output directory for each run. The summary includes per-case predic
 <details>
 <summary>Original restoration preview</summary>
 
-The historical evaluation reported 26.25 ms inference per sample and 99.48% mean ring purity on an NVIDIA T4. The research benchmark above uses additional field and mode scores.
+The original evaluation reported 99.48% mean ring purity. Inference took 26.25 ms per sample on an NVIDIA T4.
 
 ![Restored image](screenshots/restoredImagetested.png)
 
