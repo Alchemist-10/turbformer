@@ -1,0 +1,23 @@
+{
+  "output": "research\\results\\oam_audit_2026",
+  "legacy": "test_ood.h5",
+  "checkpoint": "best_model_epoch34.pth",
+  "suite": "all",
+  "legacy_per_mode": 2,
+  "repeats": 2,
+  "seed": 260217,
+  "batch_size": 8,
+  "threads": 6,
+  "skip_swin": false,
+  "torch": "2.12.1+cpu",
+  "numpy": "2.4.6",
+  "device": "cpu",
+  "checkpoint_sha256": "5904445ddaac06de20989e8a4cd88122f977e2b288085a8cc35a37fd2173c131",
+  "aperture_radius_m": 0.033,
+  "distance_m": 50.0,
+  "grid_size": 224,
+  "sweep_r0_m": [
+    0.2,
+    0.05
+  ]
+}
